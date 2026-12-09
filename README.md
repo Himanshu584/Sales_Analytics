@@ -103,13 +103,13 @@ Key analysis:
 ## Dashboard Preview
 
 ### 1. Executive Overview
-![Executive Overview]([https://github.com/Himanshu584/Sales_Analytics/blob/main/Executive_overview_dashboard.png])
+![Executive Overview](https://github.com/Himanshu584/Sales_Analytics/blob/main/dashboard_images/Executive_overview_dashboard.png)
 
 ### 2. Sales & Product Analysis
-![Sales & Product Analysis](Dashboard_Screenshots/Sales_Product_Analysis.png)
+![Sales & Product Analysis](https://github.com/Himanshu584/Sales_Analytics/blob/main/dashboard_images/Sales_%26_Product_analysis_dashboard.png)
 
 ### 3. Operations & Fulfilment Analysis
-![Operations & Fulfilment Analysis](Dashboard_Screenshots/Operations_Fulfilment.png)
+![Operations & Fulfilment Analysis](https://github.com/Himanshu584/Sales_Analytics/blob/main/dashboard_images/Operations_%26_Fulfilment_analysis_dashboard.png)
 
 ## Key Findings
 
